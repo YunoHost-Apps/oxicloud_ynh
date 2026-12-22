@@ -13,8 +13,8 @@ maintainers = ["eric_G"]
 
 [upstream]
 license = "MIT"
-website = "https://atalayalabs.github.io/OxiCloud/"
-code = "https://github.com/AtalayaLabs/OxiCloud/"
+website = "https://github.com/Enoiko/"
+code = "https://github.com/Enoiko/enoiko/"
 
 [integration]
 yunohost = ">= 12.1.40"
