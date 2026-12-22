@@ -33,9 +33,9 @@ ynh_config_change_url_nginx
 #=================================================
 ynh_script_progression "Adding $app's configuration files..."
 
-ynh_config_add --template="oxicloud.env" --destination="$install_dir/oxicloud.env"
+ynh_config_add --template="enoiko.env" --destination="$install_dir/enoiko.env"
 
-chmod 0640 "$install_dir/oxicloud.env"
+chmod 0640 "$install_dir/enoiko.env"
 
 #=================================================
 # START SYSTEMD SERVICE

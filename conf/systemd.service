@@ -1,5 +1,5 @@
 [Unit]
-Description=OxiCloud: cloud storage
+Description=Enoiko: cloud storage
 After=network-online.target postgresql.service
 Wants=network-online.target
 
@@ -8,7 +8,7 @@ Type=simple
 User=__APP__
 Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
-ExecStart=__INSTALL_DIR__/oxicloud --config __INSTALL_DIR__/oxicloud.env
+ExecStart=__INSTALL_DIR__/enoiko --config __INSTALL_DIR__/enoiko.env
 Restart=on-failure
 RestartSec=5
 

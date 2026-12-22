@@ -22,16 +22,16 @@ ynh_script_progression "Setting up source files..."
 
 ynh_setup_source --dest_dir="$install_dir"
 
-chmod +x "$install_dir/oxicloud"
+chmod +x "$install_dir/enoiko"
 
 #=================================================
 # APP INITIAL CONFIGURATION
 #=================================================
 ynh_script_progression "Adding $app's configuration files..."
 
-ynh_config_add --template="oxicloud.env" --destination="$install_dir/oxicloud.env"
+ynh_config_add --template="enoiko.env" --destination="$install_dir/enoiko.env"
 
-chmod 0640 "$install_dir/oxicloud.env"
+chmod 0640 "$install_dir/enoiko.env"
 
 #=================================================
 # SYSTEM CONFIGURATION

@@ -2,7 +2,7 @@
 
 packaging_format = 2
 
-id = "oxicloud"
+id = "enoiko"
 name = "OxiCloud"
 description.en = "Secure & lightweight self-hosted cloud storage"
 description.fr = "Service de stockage cloud auto-hébergé, sécurisé et léger"
