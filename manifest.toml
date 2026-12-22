@@ -52,14 +52,14 @@ ram.runtime = "90M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/AtalayaLabs/OxiCloud/releases/download/v0.10.1/oxicloud-0.10.1-x86_64-unknown-linux-musl.tar.gz"
-    amd64.sha256 = "d1f53e1fb2afd00606fc3940fe82eee04886bfbf87d0d4bc820d955fc55a49cc"
-    arm64.url = "https://github.com/AtalayaLabs/OxiCloud/releases/download/v0.10.1/oxicloud-0.10.1-aarch64-unknown-linux-musl.tar.gz"
-    arm64.sha256 = "b460f75c590dc9bbe789b3b64ef8167607a24ec38250ea908a6f914d45ee85b0"
+    amd64.url = "https://github.com/Enoiko/enoiko/releases/download/v0.11.0/enoiko-0.11.0-x86_64-unknown-linux-musl.tar.gz"
+    amd64.sha256 = "a3dcf0e33da056a0f192450509056ffd27d19b2f57de906489191b14a06e8f64"
+    arm64.url = "https://github.com/Enoiko/enoiko/releases/download/v0.11.0/enoiko-0.11.0-aarch64-unknown-linux-musl.tar.gz"
+    arm64.sha256 = "ac6fd3b5780e090e1b233a2584baf2ee16e83ef41db3d44177b7cc5c1a31b49a"
 
     autoupdate.strategy = "latest_github_release"
-    autoupdate.asset.amd64 = "oxicloud-\\d+(\\.\\d+)+-x86_64-unknown-linux-musl\\.tar\\.gz"
-    autoupdate.asset.arm64 = "oxicloud-\\d+(\\.\\d+)+-aarch64-unknown-linux-musl\\.tar\\.gz"
+    autoupdate.asset.amd64 = "enoiko-\\d+(\\.\\d+)+-x86_64-unknown-linux-musl\\.tar\\.gz"
+    autoupdate.asset.arm64 = "enoiko-\\d+(\\.\\d+)+-aarch64-unknown-linux-musl\\.tar\\.gz"
 
     [resources.system_user]
     allow_email = true
