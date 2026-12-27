@@ -4,18 +4,18 @@ It shall NOT be edited by hand.
 -->
 
 <h1>
-  <img src="https://raw.githubusercontent.com/YunoHost/apps/main/logos/oxicloud.png" width="32px" alt="Logo of OxiCloud">
+  <img src="https://raw.githubusercontent.com/YunoHost/apps/main/logos/enoiko.png" width="32px" alt="Logo of OxiCloud">
   OxiCloud, packaged for YunoHost
 </h1>
 
 Secure & lightweight self-hosted cloud storage
 
-[![🌐 Official app website](https://img.shields.io/badge/Official_app_website-darkgreen?style=for-the-badge)](https://atalayalabs.github.io/OxiCloud/)
-[![Version: 0.10.1~ynh2](https://img.shields.io/badge/Version-0.10.1~ynh2-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/oxicloud/)
+[![🌐 Official app website](https://img.shields.io/badge/Official_app_website-darkgreen?style=for-the-badge)](https://github.com/Enoiko/)
+[![Version: 0.11.0~ynh1](https://img.shields.io/badge/Version-0.11.0~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/enoiko/)
 
 <div align="center">
-<a href="https://apps.yunohost.org/app/oxicloud"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
-<a href="https://github.com/YunoHost-Apps/oxicloud_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
+<a href="https://apps.yunohost.org/app/enoiko"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
+<a href="https://github.com/YunoHost-Apps/enoiko_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
 
@@ -24,19 +24,19 @@ Secure & lightweight self-hosted cloud storage
 
 ## 📦 Developer info
 
-[![Automatic tests level](https://apps.yunohost.org/badge/cilevel/oxicloud)](https://ci-apps.yunohost.org/ci/apps/oxicloud/)
+[![Automatic tests level](https://apps.yunohost.org/badge/cilevel/enoiko)](https://ci-apps.yunohost.org/ci/apps/enoiko/)
 
-🛠️ Upstream OxiCloud repository: <https://github.com/AtalayaLabs/OxiCloud/>
+🛠️ Upstream OxiCloud repository: <https://github.com/Enoiko/enoiko/>
 
-Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/oxicloud_ynh/tree/testing).
+Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/enoiko_ynh/tree/testing).
 
 The `testing` branch can be tested using:
 ```
 # fresh install:
-sudo yunohost app install https://github.com/YunoHost-Apps/oxicloud_ynh/tree/testing
+sudo yunohost app install https://github.com/YunoHost-Apps/enoiko_ynh/tree/testing
 
 # upgrade an existing install:
-sudo yunohost app upgrade oxicloud -u https://github.com/YunoHost-Apps/oxicloud_ynh/tree/testing
+sudo yunohost app upgrade enoiko -u https://github.com/YunoHost-Apps/enoiko_ynh/tree/testing
 ```
 
 ### 📚 App packaging documentation
