@@ -29,7 +29,7 @@ chmod +x "$install_dir/enoiko"
 #=================================================
 ynh_script_progression "Hardening $app's security..."
 
-opaque_setup=$(ynh_exec_as_app "$install_dir/oxicloud" opaque setup)
+opaque_setup=$(ynh_exec_as_app "$install_dir/enoiko" opaque setup)
 ynh_app_setting_set --key=opaque_setup --value="$opaque_setup"
 
 ynh_script_progression "Adding $app's configuration files..."
@@ -37,8 +37,7 @@ ynh_script_progression "Adding $app's configuration files..."
 ynh_config_add --template="enoiko.env" --destination="$install_dir/enoiko.env"
 ynh_config_add --template="enoiko.local.env" --destination="$install_dir/enoiko.local.env"
 
-chmod 0640 "$install_dir/enoiko.env"
-chmod 0640 "$install_dir/enoiko.local.env" "$install_dir/enoiko.local.env"
+chmod 0640 "$install_dir/enoiko.env" "$install_dir/enoiko.local.env"
 
 #=================================================
 # SYSTEM CONFIGURATION
