@@ -43,9 +43,8 @@ chmod +x "$install_dir/enoiko"
 ynh_script_progression "Updating $app's configuration files..."
 
 ynh_config_add --template="enoiko.env" --destination="$install_dir/enoiko.env"
-ynh_config_add --template="enoiko.local.env" --destination="$install_dir/enoiko.local.env"
 
-chmod 0640 "$install_dir/enoiko.env" "$install_dir/enoiko.local.env"
+chmod 0640 "$install_dir/enoiko.env"
 
 #=================================================
 # REAPPLY SYSTEM CONFIGURATION
